@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pilih Makanan — MauMakan</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="index.html">Mau<span>Makan</span></a>
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a class="active" href="pilih.html">Pilih Makanan</a>
+      <a href="tentang.html">Tentang Kami</a>
+    </nav>
+  </header>
+
+  <main class="page-wrap">
+    <p class="eyebrow">SESUAIKAN DENGAN MOOD-MU</p>
+    <h1>Kamu lagi pengen makan apa?</h1>
+    <p class="lead">Boleh pilih lebih dari satu, ya. Pilih semua yang cocok dengan keinginanmu.</p>
+
+    <form id="food-form" class="choice-panel">
+      <fieldset>
+        <legend>1. Jenis makanan</legend>
+        <div class="choices">
+          <label class="choice"><input type="checkbox" name="jenis" value="ayam"> 🍗 Ayam</label>
+          <label class="choice"><input type="checkbox" name="jenis" value="mie"> 🍜 Mie</label>
+          <label class="choice"><input type="checkbox" name="jenis" value="nasi"> 🍚 Nasi</label>
+          <label class="choice"><input type="checkbox" name="jenis" value="bakso"> 🍲 Bakso</label>
+          <label class="choice"><input type="checkbox" name="jenis" value="roti"> 🥪 Roti</label>
+          <label class="choice"><input type="checkbox" name="jenis" value="dessert"> 🍰 Dessert</label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>2. Rasa yang kamu inginkan</legend>
+        <div class="choices">
+          <label class="choice"><input type="checkbox" name="rasa" value="pedas"> 🌶️ Pedas</label>
+          <label class="choice"><input type="checkbox" name="rasa" value="manis"> 🍯 Manis</label>
+          <label class="choice"><input type="checkbox" name="rasa" value="gurih"> 🧂 Gurih</label>
+          <label class="choice"><input type="checkbox" name="rasa" value="segar"> 🍋 Segar</label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>3. Kisaran budget</legend>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="budget" value="hemat" required> Di bawah Rp15.000</label>
+          <label class="choice"><input type="radio" name="budget" value="sedang"> Rp15.000–30.000</label>
+          <label class="choice"><input type="radio" name="budget" value="bebas"> Di atas Rp30.000</label>
+        </div>
+      </fieldset>
+      <button class="button" type="submit">Lihat rekomendasi →</button>
+      <p id="form-message" class="form-message" aria-live="polite"></p>
+    </form>
+  </main>
+  <footer>© 2026 MauMakan</footer>
+</body>
+</html>
